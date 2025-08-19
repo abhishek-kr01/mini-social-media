@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Social Media</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">📱 Social Mini</h1>
+            <nav class="nav">
+                <button id="homeBtn" class="nav-btn active">Home</button>
+                <button id="profileBtn" class="nav-btn">Profile</button>
+                <button id="usersBtn" class="nav-btn">Users</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- User Selection -->
+            <div id="userSelection" class="section">
+                <h2>Select User</h2>
+                <select id="currentUser" class="select">
+                    <option value="">Select a user...</option>
+                </select>
+                <button id="createUserBtn" class="btn btn-secondary">Create New User</button>
+            </div>
+
+            <!-- Create User Modal -->
+            <div id="createUserModal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <h3>Create New User</h3>
+                    <form id="createUserForm">
+                        <input type="text" id="newUsername" placeholder="Username" required>
+                        <input type="email" id="newEmail" placeholder="Email" required>
+                        <textarea id="newBio" placeholder="Bio (optional)"></textarea>
+                        <button type="submit" class="btn btn-primary">Create User</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Home Section -->
+            <section id="homeSection" class="section">
+                <!-- Create Post -->
+                <div id="createPost" class="create-post" style="display: none;">
+                    <h3>Create a Post</h3>
+                    <textarea id="postContent" placeholder="What's on your mind?" maxlength="280"></textarea>
+                    <div class="char-count">
+                        <span id="charCount">0</span>/280
+                    </div>
+                    <button id="submitPost" class="btn btn-primary">Post</button>
+                </div>
+
+                <!-- Posts Feed -->
+                <div id="postsFeed" class="posts-feed">
+                    <h3>Recent Posts</h3>
+                    <div id="postsContainer"></div>
+                </div>
+            </section>
+
+            <!-- Profile Section -->
+            <section id="profileSection" class="section" style="display: none;">
+                <div id="profileContent"></div>
+            </section>
+
+            <!-- Users Section -->
+            <section id="usersSection" class="section" style="display: none;">
+                <h3>All Users</h3>
+                <div id="usersContainer"></div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Comment Modal -->
+    <div id="commentModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Comments</h3>
+            <div id="commentsContainer"></div>
+            <div id="addComment" class="add-comment" style="display: none;">
+                <textarea id="commentContent" placeholder="Add a comment..."></textarea>
+                <button id="submitComment" class="btn btn-primary">Comment</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
