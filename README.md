@@ -14,7 +14,7 @@ A complete mini social media application built with Express.js backend and vanil
 - ✅ Modern UI with smooth animations
 
 ## Project Structure
-
+ 
 ```
 mini-social-media/
 ├── server.js              # Express.js backend server
