@@ -7,7 +7,7 @@ const PORT = 3000;
 
 // Middleware
 app.use(cors());
-app.use(express.json());
+// app.use(express.json());
 app.use(express.static("public"));
 
 // In-memory database (replace with real database in production)
